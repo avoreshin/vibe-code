@@ -1,0 +1,32 @@
+{
+    "name": "vibe-code",
+    "version": "0.0.0",
+    "main": "./src/index.tsx",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "brojs server --port=8099 --with-open-browser",
+        "build": "npm run clean && brojs build --dev",
+        "build:prod": "npm run clean && brojs build",
+        "clean": "rimraf dist"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/avoreshin/vibe-code.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/avoreshin/vibe-code/issues"
+    },
+    "homepage": "https://github.com/avoreshin/vibe-code#readme",
+    "description": "",
+    "dependencies": {
+        "@brojs/cli": "^1.9.3",
+        "@types/react": "^18.3.23",
+        "@types/react-dom": "^18.3.7",
+        "express": "^4.21.2",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1"
+    }
+}
